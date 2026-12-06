@@ -1,5 +1,7 @@
 # Memory Labyrinth
 
+> **Language:** 한국어 | [English](README.en.md)
+
 ![Python](https://img.shields.io/badge/python-3.12+-blue?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-0.3+-1C3C3C?logo=langchain&logoColor=white)
@@ -633,7 +635,7 @@ flowchart LR
 | POST | `/event/select` | 이벤트 선택지 처리 | `firstPlayerId`, `roomId`, `choice` | `success`, `rewards[]`, `penalties[]` |
 | POST | `/nextfloor` | 다음 층 진입 | `playerIds[]`, `heroineIds[]`, `rawMap` | `dungeonId`, `event` |
 
-**상세 문서**: [DUNGEON_API_SPECIFICATION_V2.md](docs/DUNGEON_API_SPECIFICATION_V2.md)
+**상세 문서**: [DUNGEON_API_SPECIFICATION_V2.md](DUNGEON_API_SPECIFICATION_V2.md)
 
 ---
 
@@ -645,7 +647,7 @@ flowchart LR
 | POST | `/dungeon/interaction` | 던전 상호작용<br/>(아이템, 조명) | `dungeonPlayer`, `question` | `useItemId`, `roomLight` (0/1/2) |
 | POST | `/guild/talk` | 길드 가이드 대화 | `playerId`, `heroine_id`, `memory_progress`, `affection`, `sanity`, `question` | `responseText` |
 
-**상세 문서**: [FAIRY_API_PROTOCOL.md](docs/FAIRY_API_PROTOCOL.md)
+**상세 문서**: [FAIRY_API_PROTOCOL.md](FAIRY_API_PROTOCOL.md)
 
 ---
 
@@ -767,13 +769,13 @@ def calculate_affection_change(
 # 11. 관련 문서
 
 ## API 프로토콜
-- [API_FLOW.md](docs/NPC_API_PROTOCOL.md): NPC 대화 API 상세 (Request/Response 예시, 호출 흐름도)
-- [FAIRY_API_PROTOCOL.md](docs/FAIRY_API_PROTOCOL.md): Fairy 가이드 API 상세 (추정)
-- [DUNGEON_API_SPECIFICATION_V2.md](docs/DUNGEON_API_SPECIFICATION_V2.md): Dungeon 생성 API 상세
+- [NPC_API_PROTOCOL.md](docs/NPC_API_PROTOCOL.md): NPC 대화 API 상세 (Request/Response 예시, 호출 흐름도)
+- [FAIRY_API_PROTOCOL.md](FAIRY_API_PROTOCOL.md): Fairy 가이드 API 상세 (추정)
+- [DUNGEON_API_SPECIFICATION_V2.md](DUNGEON_API_SPECIFICATION_V2.md): Dungeon 생성 API 상세
 
 ## 기술 문서
 - [NPC_CONTEXT.md](docs/NPC_CONTEXT.md): NPC 시스템 아키텍처
-- [핵심기술 정리.md](docs/핵심기술%20정리.md): 10가지 핵심 기술 선택 이유 및 구현 방법
+- [NPC_핵심기술 정리.md](docs/NPC_%ED%95%B5%EC%8B%AC%EA%B8%B0%EC%88%A0%20%EC%A0%95%EB%A6%AC.md): 10가지 핵심 기술 선택 이유 및 구현 방법
 - [NPC_DATA_FLOW.md](docs/NPC_DATA_FLOW.md): 데이터 흐름도
 - [CONVENTION.md](CONVENTION.md): 코드 컨벤션
 
